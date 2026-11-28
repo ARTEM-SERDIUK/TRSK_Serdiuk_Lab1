@@ -1,0 +1,9 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: lab1-healthcheck-app
+    ports:
+      - "8081:8080"
+    restart: unless-stopped
